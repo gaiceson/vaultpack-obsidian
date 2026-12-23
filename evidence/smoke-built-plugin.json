@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-23T07:22:08.012Z",
+  "plugin": "VaultPack AI",
+  "version": "1.0.0",
+  "bundleBytes": 108486,
+  "commands": [
+    "bundle-current-note",
+    "bundle-folder",
+    "bundle-tag",
+    "unmask-ai-reply",
+    "verify-pro-license"
+  ],
+  "settingsGroups": [
+    "License",
+    "Bundle",
+    "Privacy filter",
+    "Masking",
+    "About"
+  ],
+  "settingsSearchReady": true,
+  "freeDepthDisabled": true,
+  "proDepthEnabled": true,
+  "freeNotes": [
+    "Projects/Root.md",
+    "Projects/Child.md"
+  ],
+  "freeExcluded": [
+    {
+      "path": "Projects/Secret Note.md",
+      "reason": "private"
+    }
+  ],
+  "freeFindings": 2,
+  "freeMasked": false,
+  "freeClampedFormat": "markdown",
+  "freeBatchBlocked": "pro_required",
+  "proXmlNotes": [
+    "Projects/Root.md",
+    "Projects/Child.md",
+    "Projects/Grandchild.md"
+  ],
+  "proMaskedEntries": [
+    "[EMAIL_1]",
+    "[API_KEY_1]"
+  ],
+  "proXmlHasPlaceholders": true,
+  "proJsonNotes": 2,
+  "folderBatchNotes": [
+    "Work/Client A.md",
+    "Work/Client B.md"
+  ],
+  "tagBatchMasked": true,
+  "unmaskRestored": true,
+  "privateRootBlocked": "private_note",
+  "maskSessionsStored": 1,
+  "result": "PASS"
+}

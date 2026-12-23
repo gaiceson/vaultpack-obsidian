@@ -1,0 +1,126 @@
+/* VaultPack AI - Context Bundler and Secret Masker */
+
+.vaultpack-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vaultpack-summary {
+  font-weight: 600;
+  color: var(--text-normal);
+}
+
+.vaultpack-notice {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.vaultpack-warning {
+  border: 1px solid var(--color-orange);
+  border-radius: 6px;
+  padding: 8px 10px;
+  background-color: var(--background-modifier-error-rgb);
+  background-color: rgba(var(--background-modifier-error-rgb), 0.08);
+}
+
+.vaultpack-warning-title {
+  font-weight: 600;
+  color: var(--text-normal);
+}
+
+.vaultpack-warning-body {
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.vaultpack-mask-list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.vaultpack-upgrade-note {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 8px 10px;
+  background-color: var(--background-secondary);
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.vaultpack-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.vaultpack-control {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+
+.vaultpack-control select,
+.vaultpack-control input[type="number"] {
+  width: auto;
+  min-width: 120px;
+}
+
+.vaultpack-control-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-normal);
+}
+
+.vaultpack-preview {
+  width: 100%;
+  min-height: 240px;
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+  white-space: pre;
+  resize: vertical;
+}
+
+.vaultpack-modal-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.vaultpack-progress {
+  color: var(--text-faint);
+  font-size: var(--font-ui-smaller);
+}
+
+.vaultpack-batch-select,
+.vaultpack-session-select {
+  width: 100%;
+}
+
+.vaultpack-unmask-input,
+.vaultpack-unmask-output {
+  width: 100%;
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+  resize: vertical;
+}
+
+.vaultpack-setting-note {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.vaultpack-license-input {
+  width: 260px;
+}

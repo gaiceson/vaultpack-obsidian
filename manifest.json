@@ -1,0 +1,10 @@
+{
+  "id": "vaultpack-ai-context",
+  "name": "VaultPack AI - Context Bundler and Secret Masker",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Bundle a note and its linked notes for AI chats like ChatGPT and Claude, estimate tokens, detect sensitive data, and mask secrets with reversible [EMAIL_1] placeholders.",
+  "author": "Ohtoson",
+  "authorUrl": "https://github.com/gaiceson",
+  "isDesktopOnly": false
+}
