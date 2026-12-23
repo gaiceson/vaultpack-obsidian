@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T07:22:08.012Z",
+  "generatedAt": "2026-12-23T07:25:43.147Z",
   "plugin": "VaultPack AI",
-  "version": "1.0.0",
-  "bundleBytes": 108486,
+  "version": "1.0.1",
+  "bundleBytes": 108527,
   "commands": [
     "bundle-current-note",
     "bundle-folder",

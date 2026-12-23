@@ -436,15 +436,19 @@ export class UnmaskModal extends Modal {
     });
 
     const copy = contentEl.createEl("button", { text: "Copy unmasked reply" });
-    copy.addEventListener("click", async () => {
-      if (!this.outputEl || !this.outputEl.value) return;
-      try {
-        await navigator.clipboard.writeText(this.outputEl.value);
-        new Notice("VaultPack: copied the unmasked reply.");
-      } catch {
-        if (this.statusEl) this.statusEl.setText("Could not access the clipboard. Select the output text and copy it manually.");
-      }
+    copy.addEventListener("click", () => {
+      void this.copyUnmasked();
     });
+  }
+
+  private async copyUnmasked(): Promise<void> {
+    if (!this.outputEl || !this.outputEl.value) return;
+    try {
+      await navigator.clipboard.writeText(this.outputEl.value);
+      new Notice("VaultPack: copied the unmasked reply.");
+    } catch {
+      if (this.statusEl) this.statusEl.setText("Could not access the clipboard. Select the output text and copy it manually.");
+    }
   }
 
   private async runUnmask(): Promise<void> {

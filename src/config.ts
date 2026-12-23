@@ -5,7 +5,7 @@
 
 export const PLUGIN_ID = "vaultpack-ai-context";
 export const PLUGIN_NAME = "VaultPack AI - Context Bundler and Secret Masker";
-export const PLUGIN_VERSION = "1.0.0";
+export const PLUGIN_VERSION = "1.0.1";
 export const PLUGIN_MIN_APP_VERSION = "1.5.0";
 export const AUTHOR = "Ohtoson";
 export const AUTHOR_URL = "https://github.com/gaiceson";

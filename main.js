@@ -31,7 +31,7 @@ module.exports = __toCommonJS(main_exports);
 var import_obsidian3 = require("obsidian");
 
 // src/config.ts
-var PLUGIN_VERSION = "1.0.0";
+var PLUGIN_VERSION = "1.0.1";
 var GUMROAD_PRODUCT_PERMALINK = "vaultpack-pro";
 var GUMROAD_PRODUCT_URL = `https://gaiceson.gumroad.com/l/${GUMROAD_PRODUCT_PERMALINK}`;
 var GUMROAD_PRODUCT_ID = "i8ZGnVuc_gMkD0ajm6jEzA==";
@@ -2122,15 +2122,18 @@ var UnmaskModal = class extends import_obsidian.Modal {
       attr: { readonly: "readonly", rows: "8", placeholder: "Unmasked reply appears here", spellcheck: "false" }
     });
     const copy = contentEl.createEl("button", { text: "Copy unmasked reply" });
-    copy.addEventListener("click", async () => {
-      if (!this.outputEl || !this.outputEl.value) return;
-      try {
-        await navigator.clipboard.writeText(this.outputEl.value);
-        new import_obsidian.Notice("VaultPack: copied the unmasked reply.");
-      } catch (e) {
-        if (this.statusEl) this.statusEl.setText("Could not access the clipboard. Select the output text and copy it manually.");
-      }
+    copy.addEventListener("click", () => {
+      void this.copyUnmasked();
     });
+  }
+  async copyUnmasked() {
+    if (!this.outputEl || !this.outputEl.value) return;
+    try {
+      await navigator.clipboard.writeText(this.outputEl.value);
+      new import_obsidian.Notice("VaultPack: copied the unmasked reply.");
+    } catch (e) {
+      if (this.statusEl) this.statusEl.setText("Could not access the clipboard. Select the output text and copy it manually.");
+    }
   }
   async runUnmask() {
     if (!this.inputEl || !this.outputEl || !this.sessionSelect) return;

@@ -1,6 +1,6 @@
 {
   "name": "vaultpack-ai-context",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "VaultPack AI — Context Bundler & Secret Masker for Obsidian (Free + Pro via Gumroad license).",
   "private": true,
   "license": "MIT",

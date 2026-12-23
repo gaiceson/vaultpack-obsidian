@@ -43,7 +43,7 @@ describe("Obsidian manifest and release metadata", () => {
   });
 
   it("declares version, minAppVersion, author, authorUrl, isDesktopOnly", () => {
-    expect(manifest.version).toBe("1.0.0");
+    expect(manifest.version).toBe("1.0.1");
     expect(manifest.version).toMatch(/^\d+\.\d+\.\d+$/);
     expect(manifest.minAppVersion).toBe("1.5.0");
     expect(manifest.author).toBe("Ohtoson");
@@ -54,6 +54,7 @@ describe("Obsidian manifest and release metadata", () => {
 
   it("versions.json maps the release version to minAppVersion", () => {
     expect(versions["1.0.0"]).toBe(manifest.minAppVersion);
+    expect(versions["1.0.1"]).toBe(manifest.minAppVersion);
   });
 
   it("uses the live Gumroad product id", () => {

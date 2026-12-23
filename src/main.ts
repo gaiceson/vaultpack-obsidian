@@ -183,7 +183,7 @@ export default class VaultPackPlugin extends Plugin {
         const files = app.vault.getMarkdownFiles();
         return files.map((file) => {
           const cache = app.metadataCache.getFileCache(file) as CachedMetadataLike | null;
-          const frontmatter = (cache?.frontmatter as Record<string, unknown> | undefined) ?? {};
+          const frontmatter = cache?.frontmatter ?? {};
           const basename = file.basename;
           const aliasesRaw = frontmatter.aliases ?? frontmatter.alias;
           const aliases = Array.isArray(aliasesRaw)
